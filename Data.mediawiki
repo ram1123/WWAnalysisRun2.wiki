@@ -1,6 +1,6 @@
 = Run ranges and luminosities =
 
-![fig](https://twiki.cern.ch/twiki/pub/CMS/PdmVAnalysisSummaryTable/PdmvAnalysisTable_v6.png)
+![https://twiki.cern.ch/twiki/pub/CMS/PdmVAnalysisSummaryTable/PdmvAnalysisTable_v6.png]
 
 = Resources =
 * [https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookMiniAOD](MiniAOD Workbook)
