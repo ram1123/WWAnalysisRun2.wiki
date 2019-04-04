@@ -1,3 +1,6 @@
+#### Table of Content
+---
+
 # L1 ECAL prefire
 
 2.  Twiki: https://twiki.cern.ch/twiki/bin/viewauth/CMS/L1ECALPrefiringWeightRecipe

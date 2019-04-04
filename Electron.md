@@ -1,3 +1,7 @@
+#### Table of Content
+
+---
+
 # Electron
 
 ## CMS Official Recommendation
