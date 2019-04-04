@@ -1,4 +1,12 @@
 #### Table of Content
+
+- [Muons](#muons)
+    + [CMS Official Recommendation](#cms-official-recommendation)
+    + [Code implementation](#code-implementation)
+        + [Muon ID](#muon-id)
+        + [Muon Trigger Scale Factor](#muon-trigger-scale-factor)
+        + [Muon ID/ISO Scale Factor](#muon-id/iso-scale-factor)
+
 ---
 
 # Muons

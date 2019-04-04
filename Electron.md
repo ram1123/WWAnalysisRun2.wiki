@@ -1,5 +1,12 @@
 #### Table of Content
 
+- [Electron](#electron)
+    - [CMS Official Recommendation](#cms-official-recommendation)
+    - [Code implementation](#code-implementation)
+        - [Electron ID](#electron-id)
+        - [Electron Trigger Scale Factor](#electron-trigger-scale-factor)
+        - [Electron ID/ISO Scale Factor](#electron-id/iso-scale-factor)
+
 ---
 
 # Electron
