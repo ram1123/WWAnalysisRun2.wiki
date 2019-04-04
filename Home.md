@@ -3,6 +3,7 @@
 - [Home](#home)
 - [WWAnalysisRun2 Framework](#wwanalysisrun2-framework)
 	- [Analysis Full Chain](#analysis-full-chain)
+    - [Machine Learning Studies](#machine-learning-studies)
 - [General](#general)
 	- [MiniAOD](#miniaod)
 	
@@ -26,6 +27,11 @@
     4.  Get Systematic shape and root file up/down for combine using script [GetAll_Systematic_Shape.C](https://github.com/ram1123/EXOVVFitter/blob/master/GetAll_Systematic_Shape.C)
     
 4.  Get root file for combine: [https://github.com/osWW-VBS/PlottingCodes/tree/master/LimitCardGenerate](https://github.com/osWW-VBS/PlottingCodes/tree/master/LimitCardGenerate)
+
+## Machine Learning Studies
+
+1. Link of TMVA setup done for 2016 analysis : [link](https://github.com/osWW-VBS/TMVA_Studies)
+
 
 # General
 
